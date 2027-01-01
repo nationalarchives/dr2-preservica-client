@@ -5,7 +5,7 @@ object Dependencies {
   private lazy val scalaCacheVersion = "1.0.0-M6"
   private lazy val nettyVersion = "4.2.21.Final"
 
-  lazy val catsRetry = "com.github.cb372" %% "cats-retry" % "4.0.0"
+  lazy val catsRetry = "org.typelevel" %% "cats-retry" % "5.0.1"
   lazy val catsCore = "org.typelevel" %% "cats-core" % "2.13.0"
   lazy val fs2Core = "co.fs2" %% "fs2-core" % "3.16.0"
   lazy val httpClient = "org.apache.httpcomponents.client5" % "httpclient5" % "5.6.5"
